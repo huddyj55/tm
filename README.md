@@ -1,4 +1,4 @@
-# scrapyard-solver
+# TM
 A hand-inked VR target practice game, all in `index.html`. Open it over https in a headset browser and choose Enter VR, or play with mouse or touch.
 
 | Button | Power |
